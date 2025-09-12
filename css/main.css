@@ -1,0 +1,54 @@
+/* Fonts:  */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap");
+
+/* * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+} */
+/* In most websites the font weight for the main document is set to a single font - ex notion has inter as the main font and then for testimonials they have used sans like playfairdisplay and for other sections they have used other fonts. */
+/* Same for this website we use poppins or any other inter font and playfair display to hightlight anything */
+
+h1 {
+  font-weight: 700;
+  font-family: "Playfair Display", serif;
+  line-height: 1.2;
+  letter-spacing: -2px; 
+  text-align: center;
+  font-size: 62px;
+}
+h2 {
+  font-weight: 700;
+  font-family: "playfair Display", serif;
+  text-align: center;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  font-size: 48px;
+}
+h3 {
+  font-weight: 700;
+  font-family: "playfair Display", serif;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  font-size: 40px;
+} 
+p {
+  font-weight: 400;
+  font-family: "playfair Display", serif;
+  line-height: 1.5;
+  font-size: 20px;
+}
+a {
+  font-weight: 400;
+  text-decoration: none;
+  line-height: 1.5;
+  font-size: 16px;
+}
+ul {
+  list-style: none;
+}
+
+/* * {
+  scroll-behavior: smooth;
+} */
